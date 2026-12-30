@@ -4,7 +4,7 @@ Portfolio web profesional orientado al área de **Quality Assurance (QA)**.
 
 ## Sobre el proyecto
 
-Este portfolio fue desarrollado para presentar mi perfil profesional, conocimientos técnicos, formación y proyectos prácticos relacionados con el testing de software.
+Este portfolio fue desarrollado para presentar mi perfil profesional, conocimientos técnicos, formación y proyectos prácticos relacionados con el testing de software, con especial orientación al sector bancario.
 
 ## Tecnologías utilizadas
 
@@ -23,7 +23,12 @@ Este portfolio fue desarrollado para presentar mi perfil profesional, conocimien
 - Playwright
 - TypeScript
 - Page Object Model (POM)
-- API Testing con Postman y Swagger
+- API Testing REST con Postman
+- API Testing SOAP
+- Validación de respuestas HTTP, JSON y XML
+- Database Testing con SQL y PostgreSQL
+- Consultas SQL, JOIN y agregaciones
+- Validación de integridad y restricciones de bases de datos
 
 ## Proyectos destacados
 
@@ -43,9 +48,36 @@ Proyecto de automatización de pruebas funcionales utilizando Playwright y TypeS
 
 - 19 pruebas automatizadas.
 - 100% de aprobación en la ejecución final.
-- Validaciones de autenticación, pagos y cuentas.
+- Validaciones de autenticación, navegación, pagos y cuentas.
+- Implementación de Page Object Model (POM).
+- Módulo de análisis de resultados con IA.
 
 [Ver repositorio](https://github.com/ArielJoseAguirre/Banking-QA-Automation-Playwright)
+
+### 3. Banking API Testing - REST
+
+Proyecto de testing de servicios API REST orientado al sector bancario.
+
+- 27 pruebas automatizadas aprobadas.
+- Validación de métodos y respuestas HTTP.
+- Pruebas de autenticación mediante tokens.
+- Validaciones de respuestas JSON.
+- Automatización con Playwright y TypeScript.
+
+[Ver repositorio](https://github.com/ArielJoseAguirre/Banking-API-Testing)
+
+### 4. Banking Database Testing - SQL
+
+Proyecto de testing de bases de datos bancarias utilizando PostgreSQL.
+
+- 13 casos de prueba documentados.
+- 13 casos aprobados según los resultados registrados.
+- Validaciones de integridad referencial.
+- Pruebas de restricciones PRIMARY KEY, FOREIGN KEY, UNIQUE y CHECK.
+- Consultas SQL con JOIN, GROUP BY, HAVING y funciones de agregación.
+- 6 evidencias de ejecución documentadas.
+
+[Ver repositorio](https://github.com/ArielJoseAguirre/Banking-Database-Testing)
 
 ## Perfiles profesionales
 
